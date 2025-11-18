@@ -1,0 +1,28 @@
+.sidebar {
+  width: 240px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 15px;
+
+  h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+
+  .item {
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+}
